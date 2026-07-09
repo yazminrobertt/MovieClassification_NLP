@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data and trained model (too large / regenerable)
+data/
+models/
+
+# Secrets (good practice even if none now)
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Movie Genre Classifier{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <div class="hero-content">
+        <h1 class="hero-title">Movie Genre Classification</h1>
+        <p class="hero-subtitle">Powered by Natural Language Processing & Machine Learning</p>
+        <p class="hero-description">
+            Discover the genre of any movie using our advanced AI model. 
+            Simply paste a plot description and let our NLP algorithm do the magic!
+        </p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('main.model') }}" class="btn btn-primary">
+                Try the Model
+            </a>
+            <a href="{{ url_for('main.about') }}" class="btn btn-secondary">
+                Learn More
+            </a>
+        </div>
+    </div>
+    <div class="hero-features">
+        <div class="feature-card">
+            <i class="fas fa-brain"></i>
+            <h3>AI-Powered</h3>
+            <p>Advanced machine learning algorithms for accurate predictions</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-bolt"></i>
+            <h3>Lightning Fast</h3>
+            <p>Get results in milliseconds with our optimized model</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>High Accuracy</h3>
+            <p>Trained on thousands of movie descriptions</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+
+{% block title %}About - Movie Genre Classifier{% endblock %}
+
+{% block content %}
+<div class="content-section">
+    <div class="page-header">
+        <h1>About This Project</h1>
+        <p>Understanding the technology behind movie genre classification</p>
+    </div>
+
+    <div class="about-container">
+        <section class="about-section">
+            <h2>Project Overview</h2>
+            <p>
+                This Movie Genre Classification system is a Natural Language Processing (NLP) project 
+                that uses machine learning to automatically predict movie genres based on plot descriptions. 
+                By analyzing the text patterns and vocabulary used in movie summaries, our model can 
+                accurately classify films into their respective genres.
+            </p>
+        </section>
+
+        <section class="about-section">
+            <h2>How It Works</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Text Preprocessing</h3>
+                    <p>The movie description is cleaned and normalized, removing special characters and converting to lowercase.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Feature Extraction</h3>
+                    <p>TF-IDF (Term Frequency-Inverse Document Frequency) vectorization converts text into numerical features.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Classification</h3>
+                    <p>A Naive Bayes classifier analyzes the features and predicts the most likely genre.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Result</h3>
+                    <p>The predicted genre is returned with confidence, ready for you to explore!</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <h2>Technical Stack</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <i class="fab fa-python"></i>
+                    <h4>Python</h4>
+                    <p>Core programming language</p>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-flask"></i>
+                    <h4>Flask</h4>
+                    <p>Web framework</p>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-brain"></i>
+                    <h4>Scikit-learn</h4>
+                    <p>Machine learning library</p>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-database"></i>
+                    <h4>NLTK</h4>
+                    <p>Natural language processing</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <h2>Key Features</h2>
+            <ul class="features-list">
+                <li>- Multi-genre classification support</li>
+                <li>- Real-time prediction processing</li>
+                <li>- TF-IDF vectorization for robust text analysis</li>
+                <li>- Naive Bayes classification algorithm</li>
+                <li>- Interactive AI chatbot for assistance</li>
+                <li>- Clean and intuitive user interface</li>
+            </ul>
+        </section>
+    </div>
+</div>
+{% endblock %}

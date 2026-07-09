@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}Model - Movie Genre Classifier{% endblock %}
+
+{% block content %}
+<div class="content-section">
+    <div class="page-header">
+        <h1> Genre Classification Model</h1>
+        <p>Paste a movie plot description and discover its genre</p>
+    </div>
+
+    <div class="model-container">
+        {% if error %}
+        <div class="alert alert-error">
+            {{ error }}
+        </div>
+        {% endif %}
+
+        <div class="model-card">
+            <form method="POST" action="{{ url_for('main.model') }}" class="model-form">
+                <div class="form-group">
+                    <label for="description">
+                        Movie Plot Description
+                    </label>
+                    <textarea 
+                        name="description" 
+                        id="description" 
+                        rows="8" 
+                        placeholder="Enter or paste a movie plot description here... 
+
+Example: 
+A young wizard discovers his magical heritage on his eleventh birthday and attends a school of witchcraft and wizardry. He makes close friends and learns about his past while facing the dark wizard who killed his parents."
+                        required
+                    ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">
+                     Predict Genre
+                </button>
+            </form>
+        </div>
+
+        <div class="info-box">
+            <h3> Tips for Best Results</h3>
+            <ul>
+                <li>Provide a detailed plot description (at least 2-3 sentences)</li>
+                <li>Include key plot points and character motivations</li>
+                <li>Describe the story's setting and atmosphere</li>
+                <li>Mention any distinctive elements (action, romance, mystery, etc.)</li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}
